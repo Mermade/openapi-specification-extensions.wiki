@@ -7,3 +7,4 @@
 Descriptions
 * [Semoasa](https://github.com/RepreZen/SEMOASA) - Specification Extension Metadata for OAS Annotations (Semoasa) is a machine-readable format for extensions to Swagger/OpenAPI 2.0 and 3.0 specifications. 
 * [SmartAPI](https://github.com/SmartAPI/smartAPI-Specification/blob/OpenAPI.next/versions/3.0.0.md) - Building a connected network of FAIR APIs 
+* [SLAs](https://github.com/isa-group) - TBA
